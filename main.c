@@ -12,6 +12,46 @@ int main(void)
     int sp = 0;
 
     /* TODO: q 個のコマンド (push / pop / top) を読み込んで処理する */
+    for (int i = 0; i < q; i++)
+    {
+        char cmd[10];
+        scanf("%s",cmd);
+
+        if(strcmp(cmd,"push")== 0)
+        {
+            int x;
+            scanf("%d",&x);
+
+            if (sp < MAX_STACK)
+            {
+                stack[sp] = x;
+                sp++;
+            }
+        }
+        else if (strcmp(cmd,"pop") == 0)
+        {
+            if (sp == 0)
+            {
+                printf("EMPTY");
+            }
+            else
+            {
+                sp--;
+                printf("%d",stack[sp]);
+            }
+        }
+        else if (strcmp(cmd,"top") == 0)
+        {
+            if (sp == 0)
+            {
+                printf("EMPTY");
+            }
+            else
+            {
+                printf("%d",stack[sp-1]);
+            }
+        }
+    }
 
     return 0;
 }
