@@ -15,7 +15,7 @@ int main(void)
     for (int i = 0; i < q; i++)
     {
         char command[10];
-        scanf("%s",command);
+        scanf("%9s",command);
 
         if(strcmp(command,"push")== 0)
         {
