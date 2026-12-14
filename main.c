@@ -32,23 +32,23 @@ int main(void)
         {
             if (sp == 0)
             {
-                printf("EMPTY");
+                printf("EMPTY\n");
             }
             else
             {
                 sp--;
-                printf("%d",stack[sp]);
+                printf("%d\n",stack[sp]);
             }
         }
         else if (strcmp(command,"top") == 0)
         {
             if (sp == 0)
             {
-                printf("EMPTY");
+                printf("EMPTY\n");
             }
             else
             {
-                printf("%d",stack[sp-1]);
+                printf("%d\n",stack[sp-1]);
             }
         }
     }
