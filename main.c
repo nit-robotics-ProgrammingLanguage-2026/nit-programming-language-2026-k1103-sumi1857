@@ -25,7 +25,6 @@ int main(void)
                 stack[sp] = x;
                 sp++;
             }
-        }
         else if (strcmp(cmmand,"pop") == 0)
         {
             if (sp == 0)
